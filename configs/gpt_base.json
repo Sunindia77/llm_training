@@ -1,0 +1,25 @@
+{
+  "_comment": "GPT-base: 12L/768d/12H ~ 124M params. Matches GPT-2 small architecture.",
+  "vocab_size":          50257,
+  "seq_len":             512,
+  "n_layers":            12,
+  "d_model":             768,
+  "n_heads":             12,
+  "d_ff":                3072,
+  "dropout":             0.1,
+  "bias":                true,
+  "weight_tying":        true,
+  "grad_checkpoint":     false,
+
+  "_optimizer": "AdamW settings (used by train.py)",
+  "lr":                  6e-4,
+  "weight_decay":        0.1,
+  "beta1":               0.9,
+  "beta2":               0.95,
+  "grad_clip":           1.0,
+
+  "_schedule": "Cosine decay with linear warmup",
+  "warmup_steps":        200,
+  "lr_decay_steps":      20000,
+  "min_lr":              6e-5
+}

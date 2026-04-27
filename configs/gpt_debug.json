@@ -1,0 +1,25 @@
+{
+  "_comment": "Tiny debug model for CPU smoke tests: 2L/128d/4H ~ 6.9M params, seq_len=64",
+  "vocab_size":          50257,
+  "seq_len":             64,
+  "n_layers":            2,
+  "d_model":             128,
+  "n_heads":             4,
+  "d_ff":                512,
+  "dropout":             0.0,
+  "bias":                true,
+  "weight_tying":        true,
+  "grad_checkpoint":     false,
+
+  "_optimizer": "AdamW",
+  "lr":                  3e-4,
+  "weight_decay":        0.1,
+  "beta1":               0.9,
+  "beta2":               0.95,
+  "grad_clip":           1.0,
+
+  "_schedule": "Cosine with warmup",
+  "warmup_steps":        10,
+  "lr_decay_steps":      500,
+  "min_lr":              3e-5
+}

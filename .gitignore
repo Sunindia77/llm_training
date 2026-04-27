@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Data (large binary files — re-generate with preprocess.py)
+data/processed/
+
+# Model checkpoints (large — keep configs, not weights)
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+
+# Logs and plots
+logs/
+*.png
+*.jpg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Env / secrets
+.env
+*.env
